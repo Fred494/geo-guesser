@@ -23,6 +23,9 @@ Games.geoguesser = function (host, Q) {
     start() { newGame(); preloadSection(); showIntro(); },
     stop() { clearInterval(timer); },
     serialize() { return g; },
+    canRestore(saved) {
+      return !!(saved && saved.orders && Q.sections[saved.secIdx] && Q.sections.every((s) => (saved.orders[s.id] || []).length === s.questions.length));
+    },
     restore(saved) {
       g = saved;
       if (g.phase === "question") { g.answers = {}; g.roundPts = {}; startQuestion(); } // recomeça a pergunta
@@ -125,7 +128,10 @@ Games.geoguesser = function (host, Q) {
     host.lockSound(p); host.floatEmoji(p.emoji);
     host.sendView(p); host.save(); renderQuestionMeta();
     const online = players().filter((x) => x.connected);
-    if (online.length && online.every((x) => g.answers[x.id])) setTimeout(endRound, 700);
+    if (online.length && online.every((x) => g.answers[x.id])) {
+      const start = g.qStart; // só termina ESTA pergunta, mesmo que o anfitrião avance entretanto
+      setTimeout(() => { if (g.qStart === start) endRound(); }, 700);
+    }
   }
 
   function recalc(p) {

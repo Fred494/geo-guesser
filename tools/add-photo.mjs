@@ -1,9 +1,9 @@
 // Acrescenta uma foto a uma secção: otimiza-a para docs/img/ e regista a pergunta no docs/questions.json.
 //
-// Escolha múltipla (lisboa, portugal, mundo):
-//   node add-photo.mjs lisboa "C:\caminho\foto.jpg" "Resposta certa" "Errada 1" "Errada 2" "Errada 3"
-// Hard-core:
-//   node add-photo.mjs hardcore "C:\caminho\foto.jpg" "Resposta" "outra resposta aceite" "e outra"
+// Escolha múltipla (capitais, sitios, logotipos):
+//   node add-photo.mjs sitios "C:\caminho\foto.jpg" "Resposta certa" "Errada 1" "Errada 2" "Errada 3"
+// Objetos (resposta escrita):
+//   node add-photo.mjs objetos "C:\caminho\foto.jpg" "Resposta" "outra resposta aceite" "e outra"
 import sharp from "sharp";
 import fs from "node:fs";
 import path from "node:path";

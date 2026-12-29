@@ -13,7 +13,7 @@ docs/                      <- é isto que o GitHub Pages publica
   games/geoguesser/        o GeoGuesser (host.js e player.js)
 tools/                     ferramentas só para ti (não fazem parte do site)
 ```
-As fotos originais (`Lisboa/`, `Portugal/`, `Mundo/`, `HardCore/`) ficam só no teu computador e não vão para o GitHub.
+Origem das imagens: bandeiras (flag-icons), logotipos (Simple Icons e gilbarbara/logos), sítios (repositórios públicos do GitHub), objetos (Khronos glTF Sample Assets e amostras do ImageNet).
 
 Para um novo mini jogo: criar `docs/games/<nome>/host.js` (regista `Games.<nome>`) e `player.js` (regista vistas em `PlayerViews`), e acrescentar os `<script>` em `host.html` / `play.html`. Os jogadores e o placar já são partilhados.
 
@@ -27,17 +27,17 @@ node serve.mjs
 - Telemóveis reais: abre no portátil o endereço de rede que o `serve.mjs` mostra (ex. `http://192.168.1.72:8080/host.html`) para o QR code apontar para lá. Telemóveis e portátil na mesma wifi. É preciso internet (o PeerJS usa um servidor público para ligar os aparelhos).
 
 ## Editar perguntas (`docs/questions.json`)
-- Escolha múltipla (`lisboa`, `portugal`, `mundo`): `answer` = opção certa, `wrong` = 3 erradas. A ordem é baralhada no jogo.
-- Hard-core (`hardcore`): `answer` + `accepted` (outras respostas aceites).
-- `settings`: zoom inicial, durações, pontos e níveis de zoom do hard-core.
+- Escolha múltipla (`capitais`, `sitios`, `logotipos`): `answer` = opção certa, `wrong` = 3 erradas. A ordem é baralhada no jogo.
+- Objetos, resposta escrita (`objetos`): `answer` + `accepted` (outras respostas aceites).
+- `settings`: zoom inicial, durações, pontos e níveis de zoom dos objetos.
 
 ## Acrescentar fotos novas
-Forma fácil: põe a foto na pasta certa (ex. `Lisboa/`) e corre, na pasta `tools`:
+Na pasta `tools` corre:
 ```
-node add-photo.mjs lisboa "..\Lisboa\minha-foto.jpg" "Resposta certa" "Errada 1" "Errada 2" "Errada 3"
-node add-photo.mjs hardcore "..\HardCore\outra.jpg" "Resposta" "outra resposta aceite"
+node add-photo.mjs sitios "C:\caminho\minha-foto.jpg" "Resposta certa" "Errada 1" "Errada 2" "Errada 3"
+node add-photo.mjs objetos "C:\caminho\outra.jpg" "Resposta" "outra resposta aceite"
 ```
-(secções: `lisboa`, `portugal`, `mundo`, `hardcore`). O script otimiza a foto para `docs/img/` e acrescenta a pergunta ao `questions.json`. Podes ter quantas fotos quiseres por secção.
+(secções: `capitais`, `sitios`, `logotipos`, `objetos`). O script otimiza a foto para `docs/img/` e acrescenta a pergunta ao `questions.json`. Podes ter quantas fotos quiseres por secção.
 
 ## Sons ao bloquear
 1. Põe os ficheiros de som (mp3, wav, ogg…) na pasta `docs/sounds/`. Sons curtos (1–3 s); tocam no máximo 3,5 s.
@@ -45,6 +45,6 @@ node add-photo.mjs hardcore "..\HardCore\outra.jpg" "Resposta" "outra resposta a
 3. Cada jogador escolhe o seu som ao entrar (toca para ouvir). Quem não escolher usa o "bip" normal.
 
 ## Pontuação
-Definida em `docs/questions.json` → `settings`: escolha múltipla 10 s no total (800 → 200 durante 8 s, 200 nos últimos 2 s); hard-core 25 s (1500 → 300 em linha reta, 300 nos últimos 2 s). Aumenta o `mcZoomSeconds` ou muda `mcMaxPoints` para ajustar.
+Definida em `docs/questions.json` → `settings`: escolha múltipla 10 s no total (800 → 200 durante 8 s, 200 nos últimos 2 s); objetos 25 s (1500 → 300 em linha reta, 300 nos últimos 2 s). Aumenta o `mcZoomSeconds` ou muda `mcMaxPoints` para ajustar.
 
 Depois de editar: `git add -A`, `git commit -m "..."`, `git push`. O site atualiza em 1–2 minutos.

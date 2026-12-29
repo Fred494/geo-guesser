@@ -1,11 +1,21 @@
+// Testa a validação das respostas escritas com as perguntas reais: node test-match.mjs
 import fs from "node:fs";
+import path from "node:path";
+const docs = path.resolve(import.meta.dirname, "..", "docs");
 globalThis.window = globalThis;
-eval(fs.readFileSync("../docs/core/common.js", "utf8").replace(/^window\.PALETTE[\s\S]*?window\.esc/m, "window.esc"));
-const t = (inp, ans, acc, exp) => { const r = matchesAnswer(inp, ans, acc); console.log(r === exp ? "ok " : "ERRO", JSON.stringify(inp), "->", ans, r); };
-t("bateria","Bateria",[],true); t("Bateía","Bateria",[],true); t("BATERIA ","Bateria",[],true);
-t("cotovelinhos","Macarrão",["macaroni","massa"],false); t("macarrao","Macarrão",["macaroni","massa"],true); t("massa","Macarrão",["macaroni","massa"],true);
-t("yo yo","Ioiô",["yoyo","yo-yo"],true); t("ioio","Ioiô",["yoyo","yo-yo"],true); t("koala","Coala",["koala"],true);
-t("porquinho da india","Hamster",["porquinho-da-índia","cobaia"],true); t("um hamster","Hamster",[],true);
-t("peach","Pêssego",["peach"],true); t("pessegos","Pêssego",["peach"],true); t("pera","Pêssego",["peach"],false);
-t("mamao","Papaia",["papaya","mamão"],true); t("alisador de gelo","Limpador de gelo",["alisador de gelo"],true); t("gelo","Limpador de gelo",["alisador de gelo"],false);
-t("chaleira","Chaleira",["kettle"],true); t("bolinha de vidro","Berlinde",["bolinha de vidro","marble"],true); t("cavalo","Hamster",[],false);
+(0, eval)(fs.readFileSync(path.join(docs, "core", "common.js"), "utf8"));
+const Q = JSON.parse(fs.readFileSync(path.join(docs, "questions.json"), "utf8"));
+let bad = 0;
+const check = (ok, msg) => { if (!ok) { bad++; console.log("ERRO", msg); } };
+for (const s of Q.sections) for (const q of s.questions) {
+  check(fs.existsSync(path.join(docs, "img", q.image)), "falta a imagem " + q.image);
+  if (s.type === "mc") check(q.wrong.length === 3 && new Set([q.answer, ...q.wrong]).size === 4, "opções de " + q.id);
+}
+const text = Q.sections.filter((s) => s.type === "text").flatMap((s) => s.questions);
+for (const q of text) {
+  const all = [q.answer, ...q.accepted];
+  for (const a of all) for (const v of [a, a.toUpperCase(), "um " + a, a.normalize("NFD").replace(/[\u0300-\u036f]/g, "")]) check(matchesAnswer(v, q.answer, q.accepted), `${v} devia contar em ${q.answer}`);
+  for (const o of text) if (o !== q) check(!matchesAnswer(o.answer, q.answer, q.accepted), `${o.answer} NÃO devia contar em ${q.answer}`);
+}
+console.log(bad ? bad + " erros" : "Tudo certo");
+process.exit(bad ? 1 : 0);

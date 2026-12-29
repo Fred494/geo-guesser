@@ -1,5 +1,5 @@
 {
-  "_ajuda": "Edita este ficheiro para mudar perguntas. 'image' é o nome da foto em docs/img/. Nas secções 'mc' (escolha múltipla) a resposta certa é 'answer' e as erradas estão em 'wrong' (a ordem é baralhada no jogo). Na secção 'text' (hard-core) 'accepted' são respostas alternativas aceites. Pontos: descem em linha reta de Max a Min e ficam em Min nos últimos 'TailSeconds' segundos (nas escolhas múltiplas: mcZoomSeconds de descida + mcExtraSeconds finais).",
+  "_ajuda": "Edita este ficheiro para mudar perguntas. 'image' é o nome da foto em docs/img/. Nas secções 'mc' (escolha múltipla) a resposta certa é 'answer' e as erradas estão em 'wrong' (a ordem é baralhada no jogo). Na secção 'text' (objetos) 'accepted' são respostas alternativas aceites. Pontos: descem em linha reta de Max a Min e ficam em Min nos últimos 'TailSeconds' segundos (nas escolhas múltiplas: mcZoomSeconds de descida + mcExtraSeconds finais).",
   "settings": {
     "mcStartZoom": 10,
     "mcZoomSeconds": 8,
@@ -21,597 +21,624 @@
   },
   "sections": [
     {
-      "id": "lisboa",
-      "name": "Lisboa",
+      "id": "capitais",
+      "name": "Capitais",
       "type": "mc",
       "questions": [
         {
-          "id": "lisboa-01",
-          "image": "lisboa-01.jpg",
-          "answer": "Convento do Carmo",
+          "id": "capitais-01",
+          "image": "capitais-01.jpg",
+          "answer": "Camberra",
           "wrong": [
-            "Portas do Sol",
-            "Sé de Lisboa",
-            "Praça de São Paulo"
+            "Sydney",
+            "Melbourne",
+            "Brisbane"
           ]
         },
         {
-          "id": "lisboa-02",
-          "image": "lisboa-02.jpg",
-          "answer": "Entrecampos",
+          "id": "capitais-02",
+          "image": "capitais-02.jpg",
+          "answer": "Otava",
           "wrong": [
-            "Baixa",
-            "Alcântara",
-            "Marvila"
+            "Toronto",
+            "Montreal",
+            "Vancouver"
           ]
         },
         {
-          "id": "lisboa-03",
-          "image": "lisboa-03.jpg",
-          "answer": "Entrecampos",
+          "id": "capitais-03",
+          "image": "capitais-03.jpg",
+          "answer": "Ancara",
           "wrong": [
-            "Príncipe Real",
-            "Areeiro",
-            "Alvalade"
+            "Istambul",
+            "Esmirna",
+            "Antália"
           ]
         },
         {
-          "id": "lisboa-04",
-          "image": "lisboa-04.jpg",
-          "answer": "Estádio do Restelo",
+          "id": "capitais-04",
+          "image": "capitais-04.jpg",
+          "answer": "Berna",
           "wrong": [
-            "Belém Park",
-            "Estádio do Estoril",
-            "Estádio da Tapadinha"
+            "Zurique",
+            "Genebra",
+            "Basileia"
           ]
         },
         {
-          "id": "lisboa-05",
-          "image": "lisboa-05.jpg",
-          "answer": "Loucos",
+          "id": "capitais-05",
+          "image": "capitais-05.jpg",
+          "answer": "Rabat",
           "wrong": [
-            "Sóbrio",
-            "Avião",
-            "Monhés"
+            "Marraquexe",
+            "Casablanca",
+            "Fez"
           ]
         },
         {
-          "id": "lisboa-06",
-          "image": "lisboa-06.jpg",
-          "answer": "Lumiar",
+          "id": "capitais-06",
+          "image": "capitais-06.jpg",
+          "answer": "Wellington",
           "wrong": [
-            "Alfragide",
-            "Miraflores",
-            "Expo"
+            "Auckland",
+            "Christchurch",
+            "Queenstown"
           ]
         },
         {
-          "id": "lisboa-07",
-          "image": "lisboa-07.jpg",
-          "answer": "MEO Arena",
+          "id": "capitais-07",
+          "image": "capitais-07.jpg",
+          "answer": "Hanói",
           "wrong": [
-            "FIL",
-            "Vasco da Gama",
-            "Pavilhão do Conhecimento"
+            "Ho Chi Minh",
+            "Da Nang",
+            "Hué"
           ]
         },
         {
-          "id": "lisboa-08",
-          "image": "lisboa-08.jpg",
-          "answer": "Miradouro do Jardim do Reconhecimento",
+          "id": "capitais-08",
+          "image": "capitais-08.jpg",
+          "answer": "Astana",
           "wrong": [
-            "Miradouro da Graça",
-            "Miradouro das Portas do Sol",
-            "Miradouro da Senhora do Monte"
+            "Almaty",
+            "Tashkent",
+            "Bishkek"
           ]
         },
         {
-          "id": "lisboa-09",
-          "image": "lisboa-09.jpg",
-          "answer": "Olaias",
+          "id": "capitais-09",
+          "image": "capitais-09.jpg",
+          "answer": "Abuja",
           "wrong": [
-            "Amoreiras",
-            "IADE",
-            "Sede do Banco Nacional Ultramarino"
+            "Lagos",
+            "Acra",
+            "Kano"
           ]
         },
         {
-          "id": "lisboa-10",
-          "image": "lisboa-10.jpg",
-          "answer": "Praça da Figueira",
+          "id": "capitais-10",
+          "image": "capitais-10.jpg",
+          "answer": "Liubliana",
           "wrong": [
-            "Praça do Rossio",
-            "Praça dos Restauradores",
-            "Praça do Martim Moniz"
+            "Zagreb",
+            "Bratislava",
+            "Maribor"
           ]
         },
         {
-          "id": "lisboa-11",
-          "image": "lisboa-11.jpg",
-          "answer": "Príncipe Real",
+          "id": "capitais-11",
+          "image": "capitais-11.jpg",
+          "answer": "Reiquiavique",
           "wrong": [
-            "Avenida da Liberdade",
-            "Areeiro",
-            "Cais do Sodré"
+            "Oslo",
+            "Tórshavn",
+            "Nuuk"
           ]
         },
         {
-          "id": "lisboa-12",
-          "image": "lisboa-12.jpg",
-          "answer": "Alvalade",
+          "id": "capitais-12",
+          "image": "capitais-12.jpg",
+          "answer": "Quito",
           "wrong": [
-            "Roma",
-            "Alameda",
-            "Campo Pequeno"
+            "Guayaquil",
+            "Bogotá",
+            "Cuenca"
           ]
         },
         {
-          "id": "lisboa-13",
-          "image": "lisboa-13.jpg",
-          "answer": "Benfica",
+          "id": "capitais-13",
+          "image": "capitais-13.jpg",
+          "answer": "Islamabad",
           "wrong": [
-            "Alfragide",
-            "Belém",
-            "Telheiras"
+            "Carachi",
+            "Lahore",
+            "Daca"
           ]
         },
         {
-          "id": "lisboa-14",
-          "image": "lisboa-14.jpg",
-          "answer": "Laranjeiras",
+          "id": "capitais-14",
+          "image": "capitais-14.jpg",
+          "answer": "Praia",
           "wrong": [
-            "Lumiar",
-            "Quinta das Conchas",
-            "Campo Grande"
+            "Mindelo",
+            "São Tomé",
+            "Bissau"
           ]
         },
         {
-          "id": "lisboa-15",
-          "image": "lisboa-15.jpg",
-          "answer": "Picoas",
+          "id": "capitais-15",
+          "image": "capitais-15.jpg",
+          "answer": "Kingston",
           "wrong": [
-            "Saldanha",
-            "Expo",
-            "Avenidas Novas"
+            "Montego Bay",
+            "Nassau",
+            "Port of Spain"
           ]
         }
       ]
     },
     {
-      "id": "portugal",
-      "name": "Portugal",
+      "id": "sitios",
+      "name": "Sítios do Mundo",
       "type": "mc",
       "questions": [
         {
-          "id": "portugal-01",
-          "image": "portugal-01.jpg",
-          "answer": "Badoca Safari Park",
+          "id": "sitios-01",
+          "image": "sitios-01.jpg",
+          "answer": "Angkor Wat, Camboja",
           "wrong": [
-            "Zoo de Lisboa",
-            "Aquamarine",
-            "Monte Selvagem"
+            "Borobudur, Indonésia",
+            "Bagan, Myanmar",
+            "Ayutthaya, Tailândia"
           ]
         },
         {
-          "id": "portugal-02",
-          "image": "portugal-02.jpg",
-          "answer": "Convento de Cristo",
+          "id": "sitios-02",
+          "image": "sitios-02.jpg",
+          "answer": "Avenida dos Baobás, Madagáscar",
           "wrong": [
-            "Mosteiro dos Jerónimos",
-            "Mosteiro da Batalha",
-            "Mosteiro de Alcobaça"
+            "Serengeti, Tanzânia",
+            "Delta do Okavango, Botsuana",
+            "Kruger, África do Sul"
           ]
         },
         {
-          "id": "portugal-03",
-          "image": "portugal-03.jpg",
-          "answer": "Santuário do Cabo Espichel",
+          "id": "sitios-03",
+          "image": "sitios-03.jpg",
+          "answer": "Chefchaouen, Marrocos",
           "wrong": [
-            "Santuário da Peninha",
-            "Santuário de Nossa Senhora da Nazaré",
-            "Santuário do Bom Jesus do Monte"
+            "Sidi Bou Said, Tunísia",
+            "Santorini, Grécia",
+            "Jodhpur, Índia"
           ]
         },
         {
-          "id": "portugal-04",
-          "image": "portugal-04.jpg",
-          "answer": "Estádio de Aveiro",
+          "id": "sitios-04",
+          "image": "sitios-04.jpg",
+          "answer": "Grande Mesquita de Djenné, Mali",
           "wrong": [
-            "Estádio de Faro",
-            "Estádio de Coimbra",
-            "Estádio de Leiria"
+            "Agadez, Níger",
+            "Aït Benhaddou, Marrocos",
+            "Shibam, Iémen"
           ]
         },
         {
-          "id": "portugal-05",
-          "image": "portugal-05.jpg",
-          "answer": "Évora",
+          "id": "sitios-05",
+          "image": "sitios-05.jpg",
+          "answer": "Fiorde de Geiranger, Noruega",
           "wrong": [
-            "Lisboa",
-            "Elvas",
-            "Algarve"
+            "Milford Sound, Nova Zelândia",
+            "Lago de Hallstatt, Áustria",
+            "Loch Ness, Escócia"
           ]
         },
         {
-          "id": "portugal-06",
-          "image": "portugal-06.jpg",
-          "answer": "Palácio de Vila Viçosa",
+          "id": "sitios-06",
+          "image": "sitios-06.jpg",
+          "answer": "Igrejas de Lalibela, Etiópia",
           "wrong": [
-            "Palácio de Queluz",
-            "Paço dos Duques de Bragança",
-            "Palácio de Mateus"
+            "Capadócia, Turquia",
+            "Matera, Itália",
+            "Grutas de Ajanta, Índia"
           ]
         },
         {
-          "id": "portugal-07",
-          "image": "portugal-07.jpg",
-          "answer": "Piódão",
+          "id": "sitios-07",
+          "image": "sitios-07.jpg",
+          "answer": "Lago Moraine, Canadá",
           "wrong": [
-            "Talasnal",
-            "Aigra Nova",
-            "Gondramaz"
+            "Lago de Bled, Eslovénia",
+            "Lago Louise, Canadá",
+            "Lago Tahoe, EUA"
           ]
         },
         {
-          "id": "portugal-08",
-          "image": "portugal-08.jpg",
-          "answer": "Porto",
+          "id": "sitios-08",
+          "image": "sitios-08.jpg",
+          "answer": "Petra, Jordânia",
           "wrong": [
-            "Guimarães",
-            "Braga",
-            "Bragança"
+            "Palmira, Síria",
+            "Hegra, Arábia Saudita",
+            "Abu Simbel, Egito"
           ]
         },
         {
-          "id": "portugal-09",
-          "image": "portugal-09.jpg",
-          "answer": "Praia do Tonel",
+          "id": "sitios-09",
+          "image": "sitios-09.jpg",
+          "answer": "Torres Petronas, Malásia",
           "wrong": [
-            "Praia da Samoqueira",
-            "Praia do Abreijo Largo",
-            "Praia dos Machados"
+            "Taipei 101, Taiwan",
+            "Marina Bay Sands, Singapura",
+            "Torre de Xangai, China"
           ]
         },
         {
-          "id": "portugal-10",
-          "image": "portugal-10.jpg",
-          "answer": "São Miguel",
+          "id": "sitios-10",
+          "image": "sitios-10.jpg",
+          "answer": "Catedral de São Basílio, Rússia",
           "wrong": [
-            "Corvo",
-            "Faial",
-            "Pico"
+            "Catedral de Santa Sofia, Ucrânia",
+            "Igreja do Sangue Derramado, Rússia",
+            "Catedral Alexandre Nevsky, Bulgária"
           ]
         },
         {
-          "id": "portugal-11",
-          "image": "portugal-11.jpg",
-          "answer": "Miradouro de Uijo",
+          "id": "sitios-11",
+          "image": "sitios-11.jpg",
+          "answer": "Montanha da Mesa, África do Sul",
           "wrong": [
-            "Miradouro de São Leonardo de Galafura",
-            "Miradouro da Pedra Bela",
-            "Miradouro do Cabo Girão"
+            "Pão de Açúcar, Brasil",
+            "Monte Roraima, Venezuela",
+            "Rochedo de Gibraltar"
           ]
         },
         {
-          "id": "portugal-12",
-          "image": "portugal-12.jpg",
-          "answer": "Costa Nova",
+          "id": "sitios-12",
+          "image": "sitios-12.jpg",
+          "answer": "Uluru, Austrália",
           "wrong": [
-            "Melides",
-            "Comporta",
-            "Salgados"
+            "Monument Valley, EUA",
+            "Wadi Rum, Jordânia",
+            "Sossusvlei, Namíbia"
           ]
         },
         {
-          "id": "portugal-13",
-          "image": "portugal-13.jpg",
-          "answer": "Faro",
+          "id": "sitios-13",
+          "image": "sitios-13.jpg",
+          "answer": "Havana, Cuba",
           "wrong": [
-            "Bragança",
-            "Braga",
-            "Beja"
+            "Cartagena, Colômbia",
+            "San Juan, Porto Rico",
+            "Salvador, Brasil"
           ]
         },
         {
-          "id": "portugal-14",
-          "image": "portugal-14.jpg",
-          "answer": "Figueira da Foz",
+          "id": "sitios-14",
+          "image": "sitios-14.jpg",
+          "answer": "Taj Mahal, Índia",
           "wrong": [
-            "Salgados",
-            "Meco",
-            "Aberta Nova"
+            "Mesquita Azul, Turquia",
+            "Mesquita Sheikh Zayed, EAU",
+            "Mausoléu de Humayun, Índia"
+          ]
+        },
+        {
+          "id": "sitios-15",
+          "image": "sitios-15.jpg",
+          "answer": "Coliseu de Roma, Itália",
+          "wrong": [
+            "Arena de Verona, Itália",
+            "Arena de Nîmes, França",
+            "Anfiteatro de El Jem, Tunísia"
           ]
         }
       ]
     },
     {
-      "id": "mundo",
-      "name": "Mundo",
+      "id": "logotipos",
+      "name": "Logotipos",
       "type": "mc",
       "questions": [
         {
-          "id": "mundo-01",
-          "image": "mundo-01.jpg",
-          "answer": "Bolívia",
+          "id": "logotipos-01",
+          "image": "logotipos-01.jpg",
+          "answer": "Starbucks",
           "wrong": [
-            "Peru",
-            "Nepal",
-            "Cazaquistão"
+            "Costa Coffee",
+            "Versace",
+            "Tim Hortons"
           ]
         },
         {
-          "id": "mundo-02",
-          "image": "mundo-02.jpg",
-          "answer": "Brasil",
+          "id": "logotipos-02",
+          "image": "logotipos-02.jpg",
+          "answer": "Shell",
           "wrong": [
-            "Peru",
-            "Egito",
-            "Namíbia"
+            "BP",
+            "Repsol",
+            "Galp"
           ]
         },
         {
-          "id": "mundo-03",
-          "image": "mundo-03.jpg",
-          "answer": "China",
+          "id": "logotipos-03",
+          "image": "logotipos-03.jpg",
+          "answer": "Airbnb",
           "wrong": [
-            "Japão",
-            "Singapura",
-            "Coreia do Sul"
+            "Booking",
+            "Tripadvisor",
+            "Trivago"
           ]
         },
         {
-          "id": "mundo-04",
-          "image": "mundo-04.jpg",
-          "answer": "Croácia",
+          "id": "logotipos-04",
+          "image": "logotipos-04.jpg",
+          "answer": "Maserati",
           "wrong": [
-            "Montenegro",
-            "Albânia",
-            "Bósnia"
+            "Alfa Romeo",
+            "Bugatti",
+            "Aston Martin"
           ]
         },
         {
-          "id": "mundo-05",
-          "image": "mundo-05.jpg",
-          "answer": "Emirados Árabes Unidos",
+          "id": "logotipos-05",
+          "image": "logotipos-05.jpg",
+          "answer": "Mitsubishi",
           "wrong": [
-            "Coreia do Sul",
-            "Arábia Saudita",
-            "Malásia"
+            "Mazda",
+            "Suzuki",
+            "Renault"
           ]
         },
         {
-          "id": "mundo-06",
-          "image": "mundo-06.jpg",
-          "answer": "Inglaterra",
+          "id": "logotipos-06",
+          "image": "logotipos-06.jpg",
+          "answer": "Red Bull",
           "wrong": [
-            "Escócia",
-            "Irlanda",
-            "País de Gales"
+            "Monster",
+            "Chicago Bulls",
+            "Lamborghini"
           ]
         },
         {
-          "id": "mundo-07",
-          "image": "mundo-07.jpg",
-          "answer": "México",
+          "id": "logotipos-07",
+          "image": "logotipos-07.jpg",
+          "answer": "Lamborghini",
           "wrong": [
-            "Guatemala",
-            "Belize",
-            "Indonésia"
+            "Ferrari",
+            "Red Bull",
+            "Porsche"
           ]
         },
         {
-          "id": "mundo-08",
-          "image": "mundo-08.jpg",
-          "answer": "Evereste",
+          "id": "logotipos-08",
+          "image": "logotipos-08.jpg",
+          "answer": "Reebok",
           "wrong": [
-            "Fitz Roy",
-            "Kilimanjaro",
-            "Denali"
+            "Fila",
+            "Asics",
+            "New Balance"
           ]
         },
         {
-          "id": "mundo-09",
-          "image": "mundo-09.jpg",
-          "answer": "Portugal",
+          "id": "logotipos-09",
+          "image": "logotipos-09.jpg",
+          "answer": "Under Armour",
           "wrong": [
-            "Brasil",
-            "Bolívia",
-            "Itália"
+            "Umbro",
+            "Champion",
+            "Kappa"
           ]
         },
         {
-          "id": "mundo-10",
-          "image": "mundo-10.jpg",
-          "answer": "República Checa",
+          "id": "logotipos-10",
+          "image": "logotipos-10.jpg",
+          "answer": "Škoda",
           "wrong": [
-            "Hungria",
-            "Itália",
-            "Alemanha"
+            "Seat",
+            "Saab",
+            "Dacia"
           ]
         },
         {
-          "id": "mundo-11",
-          "image": "mundo-11.jpg",
-          "answer": "Escócia",
+          "id": "logotipos-11",
+          "image": "logotipos-11.jpg",
+          "answer": "Firefox",
           "wrong": [
-            "Inglaterra",
-            "País de Gales",
-            "Irlanda"
+            "Opera",
+            "Safari",
+            "Tinder"
           ]
         },
         {
-          "id": "mundo-12",
-          "image": "mundo-12.jpg",
-          "answer": "Austrália",
+          "id": "logotipos-12",
+          "image": "logotipos-12.jpg",
+          "answer": "Slack",
           "wrong": [
-            "EUA",
-            "Canadá",
-            "França"
+            "Microsoft Teams",
+            "Trello",
+            "Google Fotos"
           ]
         },
         {
-          "id": "mundo-13",
-          "image": "mundo-13.jpg",
-          "answer": "Espanha",
+          "id": "logotipos-13",
+          "image": "logotipos-13.jpg",
+          "answer": "Shazam",
           "wrong": [
-            "Itália",
-            "França",
-            "Suíça"
+            "Spotify",
+            "Skype",
+            "SoundCloud"
           ]
         },
         {
-          "id": "mundo-14",
-          "image": "mundo-14.jpg",
-          "answer": "Suécia",
+          "id": "logotipos-14",
+          "image": "logotipos-14.jpg",
+          "answer": "Ubisoft",
           "wrong": [
-            "Dinamarca",
-            "Finlândia",
-            "Eslovénia"
+            "EA",
+            "Rockstar Games",
+            "Activision"
           ]
         },
         {
-          "id": "mundo-15",
-          "image": "mundo-15.jpg",
-          "answer": "Tailândia",
+          "id": "logotipos-15",
+          "image": "logotipos-15.jpg",
+          "answer": "Chevrolet",
           "wrong": [
-            "China",
-            "Japão",
-            "Malásia"
+            "Cadillac",
+            "Dodge",
+            "Opel"
           ]
         }
       ]
     },
     {
-      "id": "hardcore",
-      "name": "Hard-core",
+      "id": "objetos",
+      "name": "Objetos",
       "type": "text",
       "questions": [
         {
-          "id": "hardcore-01",
-          "image": "hardcore-01.jpg",
-          "answer": "Bateria",
-          "accepted": []
-        },
-        {
-          "id": "hardcore-02",
-          "image": "hardcore-02.jpg",
-          "answer": "Berlinde",
+          "id": "objetos-01",
+          "image": "objetos-01.jpg",
+          "answer": "Óculos de sol",
           "accepted": [
-            "bolinha de vidro",
-            "marble"
+            "óculos",
+            "óculos escuros",
+            "sunglasses"
           ]
         },
         {
-          "id": "hardcore-03",
-          "image": "hardcore-03.jpg",
-          "answer": "Chaleira",
+          "id": "objetos-02",
+          "image": "objetos-02.jpg",
+          "answer": "Relógio",
           "accepted": [
-            "kettle"
+            "relógio de pulso",
+            "watch"
           ]
         },
         {
-          "id": "hardcore-04",
-          "image": "hardcore-04.jpg",
-          "answer": "Hamster",
+          "id": "objetos-03",
+          "image": "objetos-03.jpg",
+          "answer": "Candeeiro",
           "accepted": [
-            "porquinho-da-índia",
-            "cobaia"
+            "candeeiro de mesa",
+            "abajur",
+            "lâmpada",
+            "lamp"
           ]
         },
         {
-          "id": "hardcore-05",
-          "image": "hardcore-05.jpg",
-          "answer": "Limpador de gelo",
+          "id": "objetos-04",
+          "image": "objetos-04.jpg",
+          "answer": "Chávena",
           "accepted": [
-            "alisador de gelo"
+            "chávena de chá",
+            "chávena e pires",
+            "xícara",
+            "teacup"
           ]
         },
         {
-          "id": "hardcore-06",
-          "image": "hardcore-06.jpg",
-          "answer": "Coala",
+          "id": "objetos-05",
+          "image": "objetos-05.jpg",
+          "answer": "Sofá",
           "accepted": [
-            "koala"
+            "sofá de pele",
+            "sofá de couro",
+            "couch"
           ]
         },
         {
-          "id": "hardcore-07",
-          "image": "hardcore-07.jpg",
-          "answer": "Macarrão",
+          "id": "objetos-06",
+          "image": "objetos-06.jpg",
+          "answer": "Saca-rolhas",
           "accepted": [
-            "macaroni",
-            "massa"
+            "abre-garrafas",
+            "abridor de vinho",
+            "corkscrew"
           ]
         },
         {
-          "id": "hardcore-08",
-          "image": "hardcore-08.jpg",
-          "answer": "Papaia",
+          "id": "objetos-07",
+          "image": "objetos-07.jpg",
+          "answer": "Morango",
           "accepted": [
-            "papaya",
-            "mamão"
+            "strawberry"
           ]
         },
         {
-          "id": "hardcore-09",
-          "image": "hardcore-09.jpg",
-          "answer": "Pêssego",
+          "id": "objetos-08",
+          "image": "objetos-08.jpg",
+          "answer": "Brócolos",
           "accepted": [
-            "peach"
+            "brócolo",
+            "brócolis",
+            "broccoli"
           ]
         },
         {
-          "id": "hardcore-10",
-          "image": "hardcore-10.jpg",
-          "answer": "Ioiô",
+          "id": "objetos-09",
+          "image": "objetos-09.jpg",
+          "answer": "Romã",
           "accepted": [
-            "yoyo",
-            "yo-yo"
+            "pomegranate"
           ]
         },
         {
-          "id": "hardcore-11",
-          "image": "hardcore-11.jpg",
-          "answer": "Berbequim",
+          "id": "objetos-10",
+          "image": "objetos-10.jpg",
+          "answer": "Máquina de escrever",
           "accepted": [
-            "drill",
-            "broca"
+            "typewriter"
           ]
         },
         {
-          "id": "hardcore-12",
-          "image": "hardcore-12.jpg",
-          "answer": "Bicicleta",
+          "id": "objetos-11",
+          "image": "objetos-11.jpg",
+          "answer": "Mealheiro",
           "accepted": [
-            "bike",
-            "bicla"
+            "porquinho mealheiro",
+            "porco mealheiro",
+            "porquinho",
+            "piggy bank"
           ]
         },
         {
-          "id": "hardcore-13",
-          "image": "hardcore-13.jpg",
-          "answer": "Geleira",
+          "id": "objetos-12",
+          "image": "objetos-12.jpg",
+          "answer": "Ratoeira",
           "accepted": [
-            "freezer"
+            "armadilha para ratos",
+            "armadilha de ratos",
+            "mousetrap"
           ]
         },
         {
-          "id": "hardcore-14",
-          "image": "hardcore-14.jpg",
-          "answer": "Hot Dog",
+          "id": "objetos-13",
+          "image": "objetos-13.jpg",
+          "answer": "Ananás",
           "accepted": [
-            "cachorro",
-            "cachorro quente"
+            "abacaxi",
+            "pineapple"
           ]
         },
         {
-          "id": "hardcore-15",
-          "image": "hardcore-15.jpg",
-          "answer": "Waffle",
+          "id": "objetos-14",
+          "image": "objetos-14.jpg",
+          "answer": "Semáforo",
           "accepted": [
-            "gaufre",
-            "gofre",
-            "waffles"
+            "sinal de trânsito",
+            "sinal luminoso",
+            "traffic light"
+          ]
+        },
+        {
+          "id": "objetos-15",
+          "image": "objetos-15.jpg",
+          "answer": "Papel higiénico",
+          "accepted": [
+            "rolo de papel higiénico",
+            "papel de casa de banho",
+            "toilet paper"
           ]
         }
       ]

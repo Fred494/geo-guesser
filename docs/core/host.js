@@ -162,8 +162,11 @@
   function startAfterOnline() {
     const saved = H.savedState;
     if (saved && saved.phase === "game" && Games[saved.gameId]) {
+      const inst = Games[saved.gameId](H, H.Q);
+      // As perguntas mudaram desde a última partida guardada: não dá para retomar, volta à sala.
+      if (inst.canRestore && !inst.canRestore(saved.game)) { renderLobby(); H.save(); return; }
       H.phase = "game"; H.gameId = saved.gameId;
-      H.inst = Games[saved.gameId](H, H.Q);
+      H.inst = inst;
       H.inst.restore(saved.game);
       H.toast("Partida retomada.");
     } else renderLobby();
