@@ -1,0 +1,7 @@
+# Publica a pasta docs/ no Render como site estático (sem servidor).
+services:
+  - type: web
+    name: elvas-guesser
+    runtime: static
+    buildCommand: echo "Sem build"
+    staticPublishPath: ./docs
