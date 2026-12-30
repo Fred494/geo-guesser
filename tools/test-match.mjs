@@ -14,8 +14,9 @@ for (const s of Q.sections) for (const q of s.questions) {
 const text = Q.sections.filter((s) => s.type === "text").flatMap((s) => s.questions);
 for (const q of text) {
   const all = [q.answer, ...q.accepted];
-  for (const a of all) for (const v of [a, a.toUpperCase(), "um " + a, a.normalize("NFD").replace(/[\u0300-\u036f]/g, "")]) check(matchesAnswer(v, q.answer, q.accepted), `${v} devia contar em ${q.answer}`);
-  for (const o of text) if (o !== q) check(!matchesAnswer(o.answer, q.answer, q.accepted), `${o.answer} NÃO devia contar em ${q.answer}`);
+  for (const a of all) for (const v of [a, a.toUpperCase(), "um " + a, "a " + a, "the " + a, a.normalize("NFD").replace(/[\u0300-\u036f]/g, "")]) check(matchesAnswer(v, q.answer, q.accepted), `${v} devia contar em ${q.answer}`);
+  // nenhuma resposta de outro objeto (em português ou inglês) pode contar neste
+  for (const o of text) if (o !== q) for (const v of [o.answer, ...o.accepted]) check(!matchesAnswer(v, q.answer, q.accepted), `${v} NÃO devia contar em ${q.answer}`);
 }
 console.log(bad ? bad + " erros" : "Tudo certo");
 process.exit(bad ? 1 : 0);
